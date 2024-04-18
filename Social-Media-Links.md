@@ -1,0 +1,5 @@
+ - Facebook: https://facebook.com/ComedyArtsCLT
+ - Twitter/X: https://twitter.com/CATChImprov
+ - Instagram: https://www.instagram.com/comedyartstheaterofclt/
+ - Yelp: https://www.yelp.com/biz/comedy-arts-theater-of-charlotte-charlotte
+ - Google: https://goo.gl/maps/1Rc1D6ZPUvP2
